@@ -1,1 +1,1 @@
-Welcome to the flexapi wiki!
+This is internal documentation for the FLEX API. The endpoints described within are used solely for the FLEX Application, please deploy your own server if you want to use.
